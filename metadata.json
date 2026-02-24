@@ -1,0 +1,7 @@
+{
+  "name": "EcoScan",
+  "description": "AI-powered waste sorting assistant using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
